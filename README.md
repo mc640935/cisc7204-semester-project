@@ -26,3 +26,14 @@ Dependency installation requires internet access. The analysis uses the included
 | `output/` | Country and combined result CSVs with five figures per country in PNG and SVG |
 
 The source snapshots are dated 5 November 2026. The retrieval manifest records the exact URLs and file hashes. See [OWID CO₂ data](https://github.com/owid/co2-data) and [World Bank indicator NY.GDP.PCAP.KD](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD).
+## Key Findings
+
+From 2000 to 2022, real GDP per capita increased in all three countries. China’s GDP per capita increased by about 428.8%, while CO2 emissions per capita increased by about 186.3%, indicating relative per-capita decoupling. Japan’s GDP per capita increased by about 17.8%, while CO2 emissions per capita decreased by about 17.0%, indicating absolute per-capita decoupling. South Korea’s GDP per capita increased by about 101.6%, while CO2 emissions per capita increased by about 24.6%, also indicating relative per-capita decoupling.
+
+## Limitations
+
+This analysis covers only China, Japan, and South Korea from 2000 to 2022. GDP and CO2 data come from different providers and may use different population estimates. The classification also depends on the selected start and end years. Therefore, the results should not be generalized to all East Asian countries.
+
+## Dataset Source and Permissions
+
+CO2 data were obtained from Our World in Data, and GDP per-capita data were obtained from the World Bank. Source documentation and retrieval information are included in the data directory.
