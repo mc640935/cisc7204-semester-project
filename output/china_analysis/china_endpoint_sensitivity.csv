@@ -1,0 +1,4 @@
+period,gdp_growth_pct,co2_growth_pct,intensity_change_pct,classification,category_changed_vs_baseline
+2000-2022,428.7755881659834,186.34146341463412,-45.848206720777895,Relative per-capita decoupling,False
+2000-2019,362.89233768107385,162.2299651567944,-43.34968548616005,Relative per-capita decoupling,False
+2000-02 mean -> 2020-22 mean,366.9588474058156,165.0830824132931,-43.23202485915856,Relative per-capita decoupling,False

@@ -1,0 +1,4 @@
+period,gdp_growth_pct,co2_growth_pct,intensity_change_pct,classification
+2000-2022,17.83852247103472,-16.974095353291,-29.54264623683043,Absolute per-capita decoupling
+2000-2010,4.820447875060285,-4.76766454994455,-9.14717750150552,Absolute per-capita decoupling
+2010-2022,12.419403713568578,-12.817527519051652,-22.448910418454947,Absolute per-capita decoupling

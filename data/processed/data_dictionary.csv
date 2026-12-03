@@ -1,0 +1,10 @@
+field,definition,unit_or_values
+iso_code,ISO3 country code,CHN/JPN/KOR
+country,Standardized display name,text
+year,Calendar year,2000-2022
+gdp_per_capita_constant_2015_usd,World Bank NY.GDP.PCAP.KD,constant 2015 US dollars/person
+co2_per_capita_tonnes,"OWID co2_per_capita; territorial, excludes land-use change",tonnes CO2/person
+owid_country,Country name retained from OWID,text
+wb_country,Country name retained from World Bank,text
+gdp_source_indicator,World Bank indicator identifier,text
+co2_source_variable,OWID source column identifier,text

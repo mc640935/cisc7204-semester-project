@@ -1,0 +1,70 @@
+iso_code,country,year,gdp_per_capita_constant_2015_usd,co2_per_capita_tonnes,owid_country,wb_country,gdp_source_indicator,co2_source_variable
+CHN,China,2000,2237.30047918692,2.87,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2001,2405.99411858042,2.912,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2002,2610.66275070444,3.185,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2003,2856.85053293219,3.735,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2004,3127.91444892337,4.002,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2005,3465.72767067642,4.49,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2006,3883.27464370816,4.921,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2007,4409.69709445986,5.261,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2008,4811.34486346262,5.617,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2009,5237.78809982377,5.871,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2010,5764.65012366375,6.37,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2011,6275.71634288814,6.999,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2012,6723.09003744607,7.132,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2013,7197.937319496,7.21,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2014,7686.37369520403,7.188,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2015,8175.33285077393,7.061,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2016,8679.22528805041,6.943,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2017,9221.35045639842,7.08,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2018,9798.57890566402,7.292,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2019,10356.2924890582,7.526,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2020,10573.3794064211,7.641,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2021,11469.3174514512,7.911,China,China,NY.GDP.PCAP.KD,co2_per_capita
+CHN,China,2022,11830.298767861,8.218,China,China,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2000,31779.3788459032,9.921,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2001,31793.1269485489,9.79,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2002,31746.2430105713,10.005,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2003,32115.5810785373,10.056,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2004,32783.1292835489,10.008,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2005,33385.9179590327,10.057,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2006,33880.6890093456,9.871,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2007,34426.6937124867,10.141,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2008,34008.5915147362,9.587,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2009,31993.8588053706,9.051,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2010,33311.2872381879,9.448,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2011,33306.1802259719,9.846,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2012,33909.4911855243,10.178,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2013,34636.6924746166,10.271,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2014,34996.8796756631,9.886,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2015,35664.6446110613,9.585,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2016,35934.4467886662,9.436,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2017,36547.7357437305,9.321,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2018,36899.3847079435,8.971,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2019,36837.2583653113,8.698,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2020,35363.2996951789,8.213,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2021,36792.556429474,8.422,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+JPN,Japan,2022,37448.3504824849,8.237,Japan,Japan,NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2000,17763.1353417297,9.408,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2001,18460.4288193829,9.685,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2002,19775.3800655139,10.065,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2003,20278.0406421178,10.212,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2004,21244.8136800528,10.302,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2005,22123.7613066851,10.422,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2006,23162.1860111297,10.488,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2007,24391.7651013448,10.829,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2008,24934.5396367691,11.015,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2009,25009.9148311999,11.078,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2010,26623.0487122927,12.187,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2011,27393.455357272,12.69,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2012,27944.0564190045,12.66,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2013,28732.711152033,12.674,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2014,29470.6732991655,12.453,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2015,30171.7906545222,12.439,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2016,31005.4072876388,12.435,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2017,31979.9027302467,12.713,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2018,32852.8887488942,12.977,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2019,33496.3113815643,12.481,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2020,33215.9298928108,11.524,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2021,34792.9397214598,11.882,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
+KOR,South Korea,2022,35809.0138105144,11.72,South Korea,"Korea, Rep.",NY.GDP.PCAP.KD,co2_per_capita
